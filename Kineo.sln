@@ -1,0 +1,43 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kineo.Domain", "src\Kineo.Domain\Kineo.Domain.csproj", "{8B5F2C1A-4E9D-4F2B-9C7A-1D3E5F7A9B0C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kineo.Application", "src\Kineo.Application\Kineo.Application.csproj", "{9C6A3D2B-5F0E-5A3C-AD8B-2E4F608B0C1D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kineo.Infrastructure", "src\Kineo.Infrastructure\Kineo.Infrastructure.csproj", "{AD7B4E3C-601F-6B4D-BE9C-3F5A719C1D2E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kineo.Api", "src\Kineo.Api\Kineo.Api.csproj", "{BE8C5F4D-7120-7C5E-CFAD-406B82AD2E3F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kineo.Tests", "tests\Kineo.Tests\Kineo.Tests.csproj", "{CF9D60E5-8231-8D6F-D0BE-517C93BE3F40}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8B5F2C1A-4E9D-4F2B-9C7A-1D3E5F7A9B0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B5F2C1A-4E9D-4F2B-9C7A-1D3E5F7A9B0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B5F2C1A-4E9D-4F2B-9C7A-1D3E5F7A9B0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B5F2C1A-4E9D-4F2B-9C7A-1D3E5F7A9B0C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C6A3D2B-5F0E-5A3C-AD8B-2E4F608B0C1D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C6A3D2B-5F0E-5A3C-AD8B-2E4F608B0C1D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C6A3D2B-5F0E-5A3C-AD8B-2E4F608B0C1D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C6A3D2B-5F0E-5A3C-AD8B-2E4F608B0C1D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AD7B4E3C-601F-6B4D-BE9C-3F5A719C1D2E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD7B4E3C-601F-6B4D-BE9C-3F5A719C1D2E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD7B4E3C-601F-6B4D-BE9C-3F5A719C1D2E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD7B4E3C-601F-6B4D-BE9C-3F5A719C1D2E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BE8C5F4D-7120-7C5E-CFAD-406B82AD2E3F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BE8C5F4D-7120-7C5E-CFAD-406B82AD2E3F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BE8C5F4D-7120-7C5E-CFAD-406B82AD2E3F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BE8C5F4D-7120-7C5E-CFAD-406B82AD2E3F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF9D60E5-8231-8D6F-D0BE-517C93BE3F40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF9D60E5-8231-8D6F-D0BE-517C93BE3F40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF9D60E5-8231-8D6F-D0BE-517C93BE3F40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF9D60E5-8231-8D6F-D0BE-517C93BE3F40}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
